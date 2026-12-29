@@ -7,7 +7,9 @@ ESP Meow Button
 * Web interface for configuration and controls
 * OTA firmware updates
 * Displays:
-
+  * Play Sounds
+  * Stop Sounds
+  * Volume Control
 ## Hardware
 
 ### ESP32
@@ -42,8 +44,6 @@ The button uses the ESP32 internal pull-up.
 * ESPN API
 * MAX98357A I2S amplifier
 
-
-
 ## Audio
 
 The sounds are stored in the project and compiled into the ESP32 firmware.
@@ -56,8 +56,6 @@ sounds/meow.mp3
 ```
 
 The file is referenced by the ESPHome `media_player` configuration.
-
-The scoring song duration is configurable from the web interface.
 
 ## Project Structure
 
