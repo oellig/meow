@@ -10,6 +10,7 @@ ESP Meow Button
   * Play Sounds
   * Stop Sounds
   * Volume Control
+  * Over the Air Update
 ## Hardware
 
 ### ESP32
